@@ -1,2 +1,2 @@
-Java Swing Bank Management System
-Restaurant Ordering System (Java OOP)
+Java Swing Bank Management System.
+Restaurant Ordering System (Java OOP).
